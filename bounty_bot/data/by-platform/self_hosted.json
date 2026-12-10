@@ -35,7 +35,7 @@
       "Hardware"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:11.404553+00:00"
+    "last_updated": "2026-12-10T12:35:48.153830+00:00"
   },
   {
     "id": "microsoft-msrc",
@@ -72,7 +72,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:11.404581+00:00"
+    "last_updated": "2026-12-10T12:35:48.153866+00:00"
   },
   {
     "id": "meta-whitehat",
@@ -107,7 +107,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:11.404589+00:00"
+    "last_updated": "2026-12-10T12:35:48.153876+00:00"
   },
   {
     "id": "apple-security-bounty",
@@ -143,7 +143,7 @@
       "Cloud"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:11.404595+00:00"
+    "last_updated": "2026-12-10T12:35:48.153883+00:00"
   },
   {
     "id": "cisa-vdp",
@@ -174,7 +174,7 @@
       "Infrastructure"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:11.404614+00:00"
+    "last_updated": "2026-12-10T12:35:48.153906+00:00"
   },
   {
     "id": "sectxt-cloudflare-com",
@@ -201,7 +201,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:12.255017+00:00"
+    "last_updated": "2026-12-10T12:35:48.575865+00:00"
   },
   {
     "id": "sectxt-stripe-com",
@@ -228,7 +228,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:13.140812+00:00"
+    "last_updated": "2026-12-10T12:35:49.041251+00:00"
   },
   {
     "id": "sectxt-airbnb-com",
@@ -255,7 +255,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:13.779093+00:00"
+    "last_updated": "2026-12-10T12:35:49.569974+00:00"
   },
   {
     "id": "sectxt-gitlab-com",
@@ -282,6 +282,6 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-09T09:08:14.075375+00:00"
+    "last_updated": "2026-12-10T12:35:49.882585+00:00"
   }
 ]
