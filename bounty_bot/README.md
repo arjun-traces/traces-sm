@@ -12,7 +12,7 @@
 | **Paid Bug Bounties** | **10** |
 | **Vulnerability Disclosure Programs (VDPs)** | **5** |
 | **Combined Max Bounty Pool** | **$2,850,000.00** |
-| **Last Bot Sync** | `2026-12-13 11:17:41 UTC` |
+| **Last Bot Sync** | `2026-12-14 12:00:34 UTC` |
 
 ---
 
